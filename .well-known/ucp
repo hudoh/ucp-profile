@@ -1,0 +1,18 @@
+{
+  "ucp": {
+    "version": "2026-08-25",
+    "capabilities": {
+      "dev.ucp.shopping.catalog.search": [{ "version": "2026-08-25" }],
+      "dev.ucp.shopping.catalog.lookup": [{ "version": "2026-08-25" }],
+      "dev.ucp.shopping.cart": [{ "version": "2026-08-25" }],
+      "dev.ucp.shopping.checkout": [{ "version": "2026-08-25" }],
+      "dev.ucp.shopping.order": [{ "version": "2026-08-25" }],
+      "dev.ucp.shopping.fulfillment": [{ "version": "2026-08-25" }],
+      "dev.ucp.common.identity_linking": [{ "version": "2026-08-25" }],
+      "dev.ucp.common.payment.terms": [{ "version": "2026-08-25" }],
+      "dev.ucp.common.quote": [{ "version": "2026-08-25" }]
+    }
+  },
+  "name": "UCP Buyer Panel (prototype)",
+  "description": "Non-production buyer-side procurement prototype. Reads catalogs, builds supplier carts and hands off to a buyer-owned requisition. Never completes a checkout."
+}
